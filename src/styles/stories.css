@@ -1,0 +1,171 @@
+/* Updated with Egyptian theme colors and styling */
+.stories-container {
+  padding: var(--spacing-xl);
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+  padding-bottom: var(--spacing-xl);
+  border-bottom: 3px solid var(--secondary);
+}
+
+.page-header h1 {
+  color: var(--primary);
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+  flex: 1;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-2xl);
+}
+
+.story-card {
+  background: var(--bg-base);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  /* Updated border color to match Egyptian gold accent */
+  border: 2px solid var(--neutral-200);
+  box-shadow: var(--shadow-md);
+}
+
+.story-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  /* Changed hover border to Egyptian gold */
+  border-color: var(--secondary);
+}
+
+.story-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+  position: relative;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.story-card:hover .story-image img {
+  transform: scale(1.05);
+}
+
+.story-card h3 {
+  padding: var(--spacing-lg);
+  color: var(--primary);
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.period {
+  /* Updated period color to Egyptian gold */
+  color: var(--secondary);
+  font-size: 12px;
+  padding: 0 var(--spacing-lg);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.difficulty {
+  color: var(--text-secondary);
+  font-size: 12px;
+  padding: 0 var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+.story-reader {
+  background: var(--bg-base);
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-lg);
+  margin-top: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+  border-top: 4px solid var(--secondary);
+}
+
+.story-reader h2 {
+  /* Updated heading color to Egyptian theme */
+  color: var(--primary);
+  margin-bottom: var(--spacing-xl);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.story-main-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-xl);
+  box-shadow: var(--shadow-lg);
+  border: 3px solid var(--secondary);
+}
+
+.story-content {
+  background-color: var(--bg-secondary);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-xl);
+  /* Updated left border to Egyptian gold */
+  border-left: 4px solid var(--secondary);
+}
+
+.btn-close {
+  background-color: transparent;
+  color: var(--accent);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-xl);
+  cursor: pointer;
+  font-weight: 600;
+  transition: all var(--transition-base);
+}
+
+.btn-close:hover {
+  background-color: var(--accent);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .stories-container {
+    padding: var(--spacing-lg);
+  }
+
+  .stories-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .story-reader {
+    padding: var(--spacing-lg);
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-header h1 {
+    font-size: 24px;
+  }
+}
